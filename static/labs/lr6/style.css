@@ -1,0 +1,66 @@
+table{
+    text-align: center;
+    border-collapse: collapse;
+}
+
+td{
+    width: 100px;
+}
+
+thead>tr>td{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+tfoot{
+  font-weight: bold;
+}
+
+td{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.light-grey{
+    background-color: rgb(191, 201, 201);
+}
+
+.dark-grey{
+    background-color: rgb(98, 101, 104);
+    color: white;
+}
+
+.left-cont{
+    text-align: right;
+    padding-right: 3px;
+}
+
+.price{
+    font-size: 30px;
+}
+
+.dark-grey, .light-grey{
+    border: 1.5px;
+    border-color: black;
+    border-style: solid;
+}
+
+.col1{
+    background-color: rgb(103, 161, 213);
+}
+
+.col2{
+    background-color: rgb(53, 102, 176);
+}
+
+.col3{
+    background-color: rgb(29, 91, 141);
+}
+
+.col4{
+    background-color: rgb(10, 63, 142);
+}
+
+img{
+    width: 40px;
+}
