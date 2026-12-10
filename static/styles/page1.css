@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+}
+
+.grid{
+    display: grid;
+    margin-left: 1%;
+    margin-right: 5%;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.text{
+    background-color: rgb(39, 39, 96);
+    color: white;
+    border-radius: 10px;
+    padding: 4%;
+    font-size: large;
+}
+
+.pdf:hover{
+    .grid{
+    grid-template-columns: repeat(4,1fr);       
+    }
+    grid-column: 1/5;
+
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a>img{
+    width: 15px;
+}

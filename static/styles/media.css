@@ -1,0 +1,92 @@
+@media (max-width: 768px){
+
+    .header{
+        margin: 0;
+        width: 100%;
+    }
+
+    .main{
+        width: 100%;
+        margin: 0;
+        grid-template-rows: repeat(3,1fr);
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .text-main{
+        grid-row: 1;
+        grid-column: 1;
+        margin-left: 4%;
+        margin-right: 4%;
+        align-self: center;
+    }
+
+    .img{
+        /* margin-left: 4%;
+        margin-right: 4%; */
+        display: none;
+    }
+
+    .message{
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .content{
+        width: 100%;
+        margin: 0;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(5,1fr);
+    }
+
+    .fst-col{
+        grid-column: 1;
+        grid-row: 1/2;
+    }  
+    
+    .trd-col{
+        grid-column: 1;
+        grid-row: 2/4;
+    }
+
+    .snd-col{
+        grid-column: 1;
+        grid-row: 4/6;
+    }
+
+    .hid{
+        display: block;
+    }
+    
+    .message + .message{
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .right-head:hover >.right-menu{
+        background-color:rgb(175, 164, 175);
+        display: block;
+        position: absolute;
+        margin-top: 1.5em;
+        }   
+
+    .left-head:hover .left-menu{
+            background-color:rgb(175, 164, 175);
+            display: block;
+            position: absolute;
+            margin-top: 1.5em;
+    }  
+
+    .grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .right-menu, .left-menu{
+        display: none;
+    }
+
+    .footer{
+        /* width: 100%; */
+        margin: 0;
+    }
+    
+}

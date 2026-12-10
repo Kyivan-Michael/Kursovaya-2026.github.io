@@ -1,0 +1,15 @@
+.message:hover{
+    box-shadow: 0 4px 12px white;
+}
+
+.header img:hover{
+    background-color:rgb(219, 212, 219);
+}
+
+.header span:hover{
+    background-color:rgb(219, 212, 219);
+}
+
+.fst-col a:hover, .trd-col a:hover{
+    background-color: rgb(113, 113, 132);
+}

@@ -1,0 +1,4 @@
+.left-head>.left-menu>img,.right-head>.right-menu>img, .left-head>img, .right-head>img, .lm>img{
+    height: 1em;
+    margin-inline: 5px;
+}

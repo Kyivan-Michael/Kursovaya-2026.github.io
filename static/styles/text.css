@@ -1,0 +1,38 @@
+/* форматиривание span */
+
+.left-head>span,.right-head>span{
+    margin-inline: 5px;
+    vertical-align: baseline;
+}
+
+/* форматирование р */
+
+#dec{
+    text-decoration: underline;
+}
+
+.snd-col>p{
+    color: white;
+    padding-left: 2%;
+}
+
+.trd-col>p{
+    text-align: center;
+    font-size: larger;
+}
+
+/* форматирование ссылок */
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.message>p>a{
+    color: white;
+}
+
+.fst-col>ul>li>a, .fst-col>a, .trd-col>a, .trd-col>ul>li>a{
+    color: white;
+    font-size: large;
+}
