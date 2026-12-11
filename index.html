@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Персональный сайт-портфолио. Курсовая работа по Web-технологиям: HTML5, CSS3, JavaScript, адаптивный дизайн в стиле macOS.">
+    <meta name="keywords" content="курсовая работа, веб-технологии, HTML, CSS, JavaScript, адаптивный дизайн, macOS, портфолио студента, ДонНТУ, АСУ-25, Юханцев Михаил">
+    <title>Курсовая</title>
+
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="static/styles/containers.css">
+    <link rel="stylesheet" href="static/styles/hover.css">
+    <link rel="stylesheet" href="static/styles/text.css">
+    <link rel="stylesheet" href="static/styles/image.css">
+    <link rel="stylesheet" href="static/styles/media.css">
+
+    <script src="static/script/code.js" defer></script>
+</head>
+<body>
+    
+    <div class="header" id="head">
+        <div class="left-head">
+            <div class="lm"> <img src="static/images/apple-logo.png" alt="apple-logo"> </div>
+            <div class="left-menu">
+                <span>Finder</span>
+                <span>File</span>
+                <span>Edit</span>
+                <span>View</span>
+                <span>Go</span>
+                <span>Window</span>
+                <span>Help</span>
+            </div>
+        </div>
+        <div class="right-head">
+            <div class="right-menu">
+                <img src="static/images/bluetooth_PNG38.png" alt="logo-bluetoth">
+                <img src="static/images/wifi-logo.png" alt="logo-wifi">
+                <img src="static/images/volume-icon.png" alt="logo-volume">
+                <img src="static/images/charge-logo.png" alt="logo-charge">
+                <img src="static/images/search-logo.png" alt="search-logo">
+            </div>
+            <span id="week-day"></span>
+            <span id="clock">--:--:--</span>
+            <img src="static/images/burger.png" alt="" class="hid">
+        </div>
+    </div>
+    <div class="main">
+            <div class="img"><img src="static/images/apple-x.png" alt="x+apple"></div>
+            <div class="text-main"><span>КУРСОВАЯ РАБОТА ПО ДИСЦИПЛИНЕ "ВЕБ-ТЕХНОЛОГИИ" СТУДЕНТА ГРУППЫ АСУ-25 ЮХАНЦЕВА МИХАИЛА</span></div>
+            <div class="message">
+                <div class="headline">Привет! <img src="static/images/3 balls.png" alt=""></div>
+                <p>Сегодня <span id="day">дата</span> <span id="month">месяц</span> <span id="year"></span> года!</p>
+            </div>
+             <div class="message">
+                <div class="headline">Привет! <img src="static/images/3 balls.png" alt=""></div>
+                <p id="dec">Быстрый переход:</p>
+                <p><a href="#lr">Лабораторные</a></p>
+                <p><a href="#sm">Учебные материалы</a></p>
+                <p><a href="#cl">Каталог мебели</a></p>
+                <p><a href="#comment">Комментарии</a></p>
+                <p><a href="#ft">Контактная информация</a></p>
+            </div>
+    </div>
+
+    <div class="content">
+        <div class="fst-col">
+            <div class="headline" id="lr"> <span>Лабораторные работы</span> <img src="static/images/3 balls.png" alt=""> </div>
+            <ul>
+                <li><a href="static/labs/lr1/lr 1.html" target="_blank">Лабораторная 1</a></li>
+                <li><a href="static/labs/lr2/index.html" target="_blank">Лабораторная 2</a></li>
+                <li><a href="static/labs/lr3/index.html" target="_blank">Лабораторная 4</a></li>
+                <li><a href="static/labs/lr5/макет Курсовой.png" target="_blank">Лабораторная 5</a></li>
+                <li><a href="static/labs/lr 6/index.html" target="_blank">Лабораторная 6</a></li>
+                <li><a href="static/labs/lr9/index.html" target="_blank">Лабораторная 9</a></li>
+                <li><a href="#" target="_blank">Лабораторная 10</a></li>
+                <li><a href="#" target="_blank">Лабораторная 11</a></li>
+            </ul>
+            <div class="headline"> <span id="sm">Учебные материалы</span> <img src="static/images/3 balls.png" alt=""></div>
+            <ul>
+                <li><a href="https://developer.mozilla.org/ru/" target="_blank">Справочник HTML, CSS, JS</a></li>
+                <li><a href="static/pages/page1.html" target="_blank">Методические указания к лабораторным работам по дисциплине WEB-технологии</a></li>
+                <li><a href="https://rusneb.ru/catalog/000200_000018_RU_NLR_BIBL_A_012116887/?ysclid=mxj5q1rz88619470192" target="_blank">Изучаем HTML, XHTML и CSS</a></li>
+                <li><a href="https://library.cbr.ru/catalog/lib/books/289409/?ysclid=mxj5wgyc56670159811">JavaScript и jQuery. Исчерпывающее руководство</a></li>
+            </ul>
+        </div>
+        <div class="snd-col">
+            <p id="comment">Комментарии</p>
+            <hr>
+            <div class="com">
+                <input type="text" id="myIN">
+               <button id="comm">Оставить комментарий</button>
+            </div>
+            <div id="com">
+                <div class="data-d"></div>
+            </div>
+
+        </div>
+        <div class="trd-col">
+            <div class="headline"> <span id="cl">Каталог товаров</span> <img src="static/images/3 balls.png" alt=""></div>
+            <p>Диваны</p>
+            <ul>
+                <li><a href="https://www.ozon.ru/product/mebberi-divan-krovat-raskladnoy-pryamoy-hanter-layt-mehanizm-evroknizhka-202h81h82sm-velyur-3553091595/?at=1oar1N5Sn0b2hnfPWntEAdpKtCb8f4Jt&sh=67ec3-t2Kg" target="_blank">Раскладной прямой Хантер Лайт</a></li>
+                <li><a href="https://www.ozon.ru/product/divan-krovat-raskladnoy-martin-seryy-pryamoy-evrosofa-s-yashchikom-dlya-belya-rogozhka-seraya-5444881715/?at=1oar1UemzIkcESDJUFHiEqzquDBjZ-c5&sh=67ec3-t2Kg" target="_blank">Диван-кровать раскладной Мартин</a></li>
+            </ul>
+            <p>Столы</p>
+            <ul>
+                <li><a href="https://www.ozon.ru/product/stol-iz-nerzhaveyushchey-stali-1500h600-stol-proizvodstvennyy-iz-nerzhaveyki-s-bortom-150h60-1103571428/?at=1oar1RD0qohsUw_kqYR1u5Ej1QHvmp5W&sh=67ec30En_g" target="_blank">Стол из нержавеющей стали</a></li>
+                <li><a href="https://www.ozon.ru/product/nonton-kompyuternyy-stol-145h50h135-sm-2588836485/?at=1jat1_pY8W5J9col8I0BCUI0MwA7dcJW&sh=TJ3KEtxfAA" target="_blank">Компьютерный стол</a></li>
+            </ul>
+            <p>Стулья</p>
+            <ul>
+                <li><a href="https://www.ozon.ru/product/stulya-dlya-kuhni-4-sht-belyy-ridberg-eames-573903039/?at=1jat1Nb7H6h8g9u2mYvPebVcXd6RMHs4&sh=TJ3KEr01Kw" target="_blank">Стулья для кухни</a></li>
+                <li><a href="https://www.ozon.ru/product/kreslo-shirokoe-myagkoe-dlya-doma-s-vysokoy-spinkoy-tkanevoe-dlya-chteniya-i-otdyha-3525480337/?at=1jat1Mec3zoTr5XMFxNbFRDEhwxXfyGW&sh=TJ3KEr01Kw" target="_blank">Кресло широкое мягкое</a></li>
+            </ul>
+            <p>Шкафы</p>
+            <ul>
+                <li><a href="https://www.ozon.ru/product/uyutnaya-logika-shkaf-raspashnoy-135h50h220-sm-1058235134/?at=1jat1_7AossdBHrU634r-pCChMCKKmDm&sh=TJ3KEtxfAA" target="_blank">Шкаф распашной 135х50х220 см</a></li>
+                <li><a href="https://www.ozon.ru/product/uyutnaya-logika-shkaf-raspashnoy-270h50h220-sm-5199859004/?at=1jat1ZN4z004yYOc4i1pce_pyfdw9mVe&sh=TJ3KEtxfAA" target="_blank">Шкаф распашной 270х50х220 см</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer" id="ft">
+        <a href="#">uhancevmisa@gmail.com</a>
+        <span> | </span>
+        <a href="https://github.com/Kyivan-Michael/Kursovaya-2026.github.io" target="_blank">Project's GitHub</a>
+        <p>2026(c)</p>
+        <p>Host on GithubPages</p>
+    </div>
+</body>
+</html>
